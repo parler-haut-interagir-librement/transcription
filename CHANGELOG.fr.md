@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=635fe3c151de90a713a6a04b0b530f1463b81a823a425ddb833684aa8e1ddef5 -->
+<!-- phil-dev source-sha256=9b57fb61a58b5b9cc2528c5062e27f6f1cd198937260adba8b078c1980e54f32 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,7 +9,17 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 
 ## Non publié
 
-La prochaine version est la 0.1.2-alpha.
+La prochaine version est la 0.1.3-alpha.
+
+### Modifié
+
+- `WhisperCppTranscriber` et `OpenAiTranscriber` écrivent leurs requêtes `multipart/form-data` avec `symfony/mime`,
+  désormais requis, au lieu de leur propre encodeur : chaque champ porte maintenant
+  `Content-Type: text/plain; charset=utf-8` et chaque partie `Content-Transfer-Encoding: 8bit`, que les lecteurs de
+  formulaires ignorent, et la frontière est celle que tire Symfony Mime. L'enregistrement est toujours lu par morceaux
+  pendant l'envoi de la requête, jamais en entier en mémoire, sous le même nom réduit. `ext-sodium` n'est plus requis.
+
+## 0.1.2-alpha - 2026-12-01
 
 ### Sécurité
 
