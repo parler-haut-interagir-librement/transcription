@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9b57fb61a58b5b9cc2528c5062e27f6f1cd198937260adba8b078c1980e54f32 -->
+<!-- phil-dev source-sha256=5166a6e6aa64412fe3def0fad682fa9385cadff47b8df8eefc72912331b55f76 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,15 @@ Tous les changements notables de `phil/transcription` sont consignés dans ce fi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.4-alpha - 2026-12-16
 
-La prochaine version est la 0.1.3-alpha.
+### Sécurité
+
+- Exige `symfony/mime` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/mime` `CVE-2026-149604` (élevé),
+  `CVE-2026-149605` (élevé), `CVE-2026-149606` (élevé), `CVE-2026-149607` et `CVE-2026-149608`.
+
+## 0.1.3-alpha - 2026-12-08
 
 ### Modifié
 
