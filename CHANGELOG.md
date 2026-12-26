@@ -6,6 +6,13 @@ All notable changes to `phil/transcription` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-26
+
+### Security
+
+- Requires `phil/timed-text` 0.1.4-alpha, its latest security release, at least; earlier versions are no longer
+  accepted.
+
 ## 0.1.4-alpha - 2026-12-16
 
 ### Security

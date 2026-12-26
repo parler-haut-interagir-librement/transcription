@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5166a6e6aa64412fe3def0fad682fa9385cadff47b8df8eefc72912331b55f76 -->
+<!-- phil-dev source-sha256=7fe94ee124c2aca6fe700a1981feac94322378b306a6147e8e3f12357f361bd9 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/transcription` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige au moins `phil/timed-text` 0.1.4-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.4-alpha - 2026-12-16
 
