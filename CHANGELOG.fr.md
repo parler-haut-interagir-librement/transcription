@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7fe94ee124c2aca6fe700a1981feac94322378b306a6147e8e3f12357f361bd9 -->
+<!-- phil-dev source-sha256=419e106d2cc780244bbea7cc74f9ba891ae9b42b5bf47067d676e074f12f89ca -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/transcription` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.6-alpha - 2026-12-29
+
+### Sécurité
+
+- [Un serveur whisper.cpp](doc/fr/installation.md#un-serveur-whispercpp) demande whisper.cpp 1.9.4 ou plus récent : la
+  1.9.3, une préversion, a corrigé une lecture au-delà du tampon sur un enregistrement très court et une écriture
+  au-delà du tampon sur un fichier de modèle mal formé.
 
 ## 0.1.5-alpha - 2026-12-26
 

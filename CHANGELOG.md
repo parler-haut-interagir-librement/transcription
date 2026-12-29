@@ -6,6 +6,14 @@ All notable changes to `phil/transcription` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.6-alpha - 2026-12-29
+
+### Security
+
+- [A whisper.cpp server](doc/installation.md#a-whispercpp-server) asks for whisper.cpp 1.9.4 or later: 1.9.3, a
+  pre-release, fixed a read past the end of the buffer on a very short recording and a write past it on a malformed
+  model file.
+
 ## 0.1.5-alpha - 2026-12-26
 
 ### Security
